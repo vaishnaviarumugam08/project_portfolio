@@ -12,10 +12,6 @@ CSS
 
 JavaScript
 
-Python / Java / Machine Learning (as applicable)
-
-Git & GitHub
-
 ⚙️ Features
 
 Simple and intuitive user interface
